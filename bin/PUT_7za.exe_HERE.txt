@@ -1,0 +1,26 @@
+Drop the 7-Zip CLI files into this folder before building the .exe.
+
+Option A -- Full 7-Zip install (recommended; you already have the installer)
+---------------------------------------------------------------------------
+1. Run the installer you downloaded (e.g. 7z2601-x64.exe).
+2. Copy these two files from "C:\Program Files\7-Zip\" into this bin\ folder:
+       7z.exe
+       7z.dll
+
+Option B -- "7-Zip Extra" standalone
+------------------------------------
+1. Download "7-Zip Extra" from https://www.7-zip.org/ (a small .7z archive).
+2. Open it and copy 7za.exe into this folder.
+
+Verify
+------
+After copying, this bin\ folder should contain EITHER:
+  - 7z.exe AND 7z.dll      (Option A), or
+  - 7za.exe                (Option B)
+
+Then run:
+
+    pyinstaller FolderVault.spec
+
+The resulting dist\FolderVault.exe is fully self-contained -- end users do
+NOT need to install 7-Zip on their machine.

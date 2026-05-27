@@ -1,0 +1,6 @@
+# FolderVault uses only the Python standard library at runtime.
+# Tkinter, sqlite3, hashlib, subprocess and ctypes ship with CPython on Windows.
+#
+# The list below is for the optional packaging step.
+
+pyinstaller>=6.0
